@@ -1,0 +1,174 @@
+@font-face {
+  font-family: Reckless;
+  src: url(Fonts/RecklessCondensedS-TRIAL-Book.woff);
+}
+@font-face {
+  font-family: Figtree;
+  src: url(Fonts/figtree_n4.3c0838aba1701047e60be6a99a1b0a40ce9b8419.woff2);
+}
+@font-face {
+  font-family: Roboto-Mono;
+  src: url(Fonts/RobotoMono-Regular.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #FBF9EB;
+}
+
+nav {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 0.8rem 1rem;
+  border: solid black 0.5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 1rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+nav i {
+  font-size: 2rem;
+  width: 33%;
+}
+nav .nav-slice-1 {
+  display: none;
+}
+nav .nav-slice-2 {
+  width: auto;
+  height: 3rem;
+  display: flex;
+}
+nav .nav-slice-2 img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+nav .nav-slice-3 {
+  display: flex;
+  width: 33%;
+  gap: 2rem;
+  align-items: center;
+  justify-content: end;
+}
+nav .nav-slice-3 h3 {
+  display: none;
+}
+
+#section-1 {
+  width: 100%;
+  background-image: url(https://www.twoleavestea.com/cdn/shop/files/AlpineBerry_mobile.webp?v=1774284087&width=1280);
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: end;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1.5rem;
+  gap: 1rem;
+  border-bottom: 1px solid #000;
+}
+#section-1 h1 {
+  font-size: clamp(3.5rem, 5vw, 5rem);
+  font-family: Reckless;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+}
+#section-1 p {
+  font-size: clamp(1.1rem, 1.3vw, 1.3rem);
+  font-family: Figtree;
+  color: white;
+  text-align: center;
+}
+#section-1 button {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  width: 85vw;
+  border: none;
+  font-size: 1.1rem;
+  background-color: #2A2857;
+  color: white;
+  font-family: Figtree;
+  border-radius: 2rem;
+}
+
+#section-2 {
+  width: 100%;
+  height: 100vh;
+  padding: 1rem;
+}
+#section-2 .section-2-text {
+  padding: 10vw 10vw;
+  text-align: center;
+}
+#section-2 h1 {
+  text-align: center;
+  font-size: clamp(2rem, 5vw, 5rem);
+  font-weight: 300;
+  font-family: Reckless;
+  max-width: 80vw;
+}
+#section-2 button {
+  padding: 0.1rem 0.5rem;
+  font-family: fantasy;
+  font-weight: 300;
+  font-size: 2rem;
+  background-color: #DAAEEA;
+  border-radius: 8px;
+  border: 0.5px solid black;
+  margin-top: 4rem;
+  rotate: -5deg;
+}
+
+@media (min-width: 1024px) {
+  nav i {
+    display: none;
+  }
+  nav .nav-slice-1 {
+    display: flex;
+    gap: 1rem;
+    font-size: 1.3rem;
+    font-family: Reckless;
+    width: 33%;
+  }
+  nav .nav-slice-1 h3 {
+    font-weight: 300;
+  }
+  nav .nav-slice-3 h3 {
+    display: block;
+    font-size: 0.8rem;
+    font-family: Roboto-Mono;
+    font-weight: 550;
+  }
+  #section-1 {
+    background-image: url(Assets/Upscaled\ Tea\ Background.png);
+    align-items: start;
+  }
+  #section-1 h1 {
+    max-width: 25rem;
+    text-align: start;
+  }
+  #section-1 p {
+    text-align: start;
+    max-width: 32rem;
+  }
+  #section-1 button {
+    width: 13rem;
+  }
+}/*# sourceMappingURL=style.css.map */
